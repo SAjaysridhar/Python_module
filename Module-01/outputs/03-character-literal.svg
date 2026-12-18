@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="244" viewBox="0 0 1100 244">
+<rect width="1100" height="244" rx="18" fill="#10141c"/>
+<rect x="18" y="16" width="1064" height="54" rx="10" fill="#252d3a"/>
+<circle cx="42" cy="43" r="7" fill="#f46b65"/><circle cx="66" cy="43" r="7" fill="#f0c35c"/><circle cx="90" cy="43" r="7" fill="#59c785"/>
+<text x="130" y="50" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="bold" fill="#edf2f7">Python 3 • Character Literal • Run output</text>
+<text x="34" y="118" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#87cefa">$ python character.py</text><text x="34" y="152" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#f1f5f9">Enter a character: A</text><text x="34" y="186" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#f1f5f9">Character: A</text>
+</svg>
